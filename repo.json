@@ -1,0 +1,162 @@
+{
+  "repo": "Dell-OptiPlex-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Dell OptiPlex",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell OptiPlex (20 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "dell",
+    "optiplex"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 3020",
+      "slug": "dell-optiplex-3020-efi",
+      "title_en": "Dell OptiPlex 3020",
+      "folder": "Dell-OptiPlex-3020",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 3040_M_SFF",
+      "slug": "dell-optiplex-3040-efi",
+      "title_en": "Dell OptiPlex 3040",
+      "folder": "Dell-OptiPlex-3040",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 3050_M_SFF",
+      "slug": "dell-optiplex-3050-efi",
+      "title_en": "Dell OptiPlex 3050",
+      "folder": "Dell-OptiPlex-3050",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 3060_M_SFF",
+      "slug": "dell-optiplex-3060-efi",
+      "title_en": "Dell OptiPlex 3060",
+      "folder": "Dell-OptiPlex-3060",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 3070",
+      "slug": "dell-optiplex-3070-efi",
+      "title_en": "Dell OptiPlex 3070",
+      "folder": "Dell-OptiPlex-3070",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 3080",
+      "slug": "dell-optiplex-3080-efi",
+      "title_en": "Dell OptiPlex 3080",
+      "folder": "Dell-OptiPlex-3080",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 3090_M_SFF",
+      "slug": "dell-optiplex-3090-efi",
+      "title_en": "Dell OptiPlex 3090",
+      "folder": "Dell-OptiPlex-3090",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 5040",
+      "slug": "dell-optiplex-5040-efi",
+      "title_en": "Dell OptiPlex 5040",
+      "folder": "Dell-OptiPlex-5040",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 5060",
+      "slug": "dell-optiplex-5060-efi",
+      "title_en": "Dell OptiPlex 5060",
+      "folder": "Dell-OptiPlex-5060",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 5070",
+      "slug": "dell-optiplex-5070-efi",
+      "title_en": "Dell OptiPlex 5070",
+      "folder": "Dell-OptiPlex-5070",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 7040_M_SFF",
+      "slug": "dell-optiplex-7040-efi",
+      "title_en": "Dell OptiPlex 7040",
+      "folder": "Dell-OptiPlex-7040",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 7050_M_SFF",
+      "slug": "dell-optiplex-7050-efi",
+      "title_en": "Dell OptiPlex 7050",
+      "folder": "Dell-OptiPlex-7050",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 7060_M_SFF",
+      "slug": "dell-optiplex-7060-efi",
+      "title_en": "Dell OptiPlex 7060",
+      "folder": "Dell-OptiPlex-7060",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 7070_M_SFF",
+      "slug": "dell-optiplex-7070-m-sff-efi",
+      "title_en": "Dell OptiPlex 7070 M SFF",
+      "folder": "Dell-OptiPlex-7070-M-SFF",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 7080",
+      "slug": "dell-optiplex-7080-efi",
+      "title_en": "Dell OptiPlex 7080",
+      "folder": "Dell-OptiPlex-7080",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 7090",
+      "slug": "dell-optiplex-7090-efi",
+      "title_en": "Dell OptiPlex 7090",
+      "folder": "Dell-OptiPlex-7090",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 9010",
+      "slug": "dell-optiplex-9010-efi",
+      "title_en": "Dell OptiPlex 9010",
+      "folder": "Dell-OptiPlex-9010",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 9020",
+      "slug": "dell-optiplex-9020-efi",
+      "title_en": "Dell OptiPlex 9020",
+      "folder": "Dell-OptiPlex-9020",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 9020M",
+      "slug": "dell-optiplex-9020m-efi",
+      "title_en": "Dell OptiPlex 9020M",
+      "folder": "Dell-OptiPlex-9020M",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/OptiPlex/OptiPlex 9020SFF",
+      "slug": "dell-optiplex-9020sff-efi",
+      "title_en": "Dell OptiPlex 9020SFF",
+      "folder": "Dell-OptiPlex-9020SFF",
+      "version": "1.0.8"
+    }
+  ]
+}
