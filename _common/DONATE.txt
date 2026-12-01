@@ -17,8 +17,6 @@ and hardware testing costs.
 
 • Buy Me a Coffee : https://buymeacoffee.com/ocboot
 • Ko-fi           : https://ko-fi.com/ocboot
-• PayPal          : https://paypal.me/ocboot
-• Patreon         : https://patreon.com/ocboot
 
 • BTC             : bc1p4fe6rfutp3lu7p36aw5l8ejgkk7xu2frhzrj4prpvwzhs9d3d2gs8jsddq
 • ETH             : 0x790f67a90d612465E540e7aa8a7a47670c21630E

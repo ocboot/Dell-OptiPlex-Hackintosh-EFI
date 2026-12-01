@@ -83,7 +83,7 @@ jobs:
           for m in targets:
               slug = m["slug"]
               folder = m["folder"]
-              archive_name = f"{folder}-OpenCore-1.0.8-EFI.7z"
+              archive_name = f"{folder}-EFI.7z"
               stage = Path("_dist") / slug
               if stage.exists():
                   shutil.rmtree(stage)
@@ -117,7 +117,7 @@ jobs:
               "|---|---|---|",
           ]
           for m in models:
-              aname = f"{m['folder']}-OpenCore-1.0.8-EFI.7z"
+              aname = f"{m['folder']}-EFI.7z"
               dl_url = f"https://github.com/{repo_full}/releases/download/latest/{aname}"
               notes_lines.append(f"| **{m['title_en']}** | `{aname}` | [Download 7z]({dl_url}) |")
           notes_lines.extend([
