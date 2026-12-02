@@ -38,23 +38,10 @@
 - **Dell OptiPlex 9020M** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-9020M-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-9020m-efi/)
 - **Dell OptiPlex 9020SFF** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-9020SFF-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-9020sff-efi/)
 
-## Quick Start
+## Installation Guide
 
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases)** page (or click **Download .7z** in the table above).
-2. Extract the archive and copy the `EFI` folder (`EFI/BOOT` & `EFI/OC`) to the root of your USB installer or disk ESP partition.
-3. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) with [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) before booting (serial numbers are intentionally cleared).
-4. Configure your BIOS settings according to the general checklist below and check the model's **Guide** link on [ocboot.com](https://ocboot.com) for any model-specific notes.
-
-## General BIOS Settings
-
-| Setting | Recommended |
-|---|---|
-| **Secure Boot** | Disabled |
-| **SATA Mode** | AHCI |
-| **CSM / Legacy Boot** | Disabled (UEFI only) |
-| **Above 4G Decoding** | Enabled |
-| **CFG Lock** | Disabled (if available) |
-| **VT-d** | Disabled (or `DisableIoMapper` enabled) |
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
 ## Disclaimer
 
