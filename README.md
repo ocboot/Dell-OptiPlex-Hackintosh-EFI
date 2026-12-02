@@ -17,28 +17,26 @@
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **Dell OptiPlex 3020** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3020-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-3020-efi/) |
-| **Dell OptiPlex 3040** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3040-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-3040-efi/) |
-| **Dell OptiPlex 3050** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3050-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-3050-efi/) |
-| **Dell OptiPlex 3060** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3060-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-3060-efi/) |
-| **Dell OptiPlex 3070** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3070-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-3070-efi/) |
-| **Dell OptiPlex 3080** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3080-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-3080-efi/) |
-| **Dell OptiPlex 3090** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3090-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-3090-efi/) |
-| **Dell OptiPlex 5040** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-5040-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-5040-efi/) |
-| **Dell OptiPlex 5060** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-5060-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-5060-efi/) |
-| **Dell OptiPlex 5070** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-5070-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-5070-efi/) |
-| **Dell OptiPlex 7040** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7040-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-7040-efi/) |
-| **Dell OptiPlex 7050** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7050-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-7050-efi/) |
-| **Dell OptiPlex 7060** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7060-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-7060-efi/) |
-| **Dell OptiPlex 7070 M SFF** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7070-M-SFF-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-7070-m-sff-efi/) |
-| **Dell OptiPlex 7080** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7080-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-7080-efi/) |
-| **Dell OptiPlex 7090** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7090-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-7090-efi/) |
-| **Dell OptiPlex 9010** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-9010-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-9010-efi/) |
-| **Dell OptiPlex 9020** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-9020-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-9020-efi/) |
-| **Dell OptiPlex 9020M** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-9020M-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-9020m-efi/) |
-| **Dell OptiPlex 9020SFF** | - | - | macOS | [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-9020SFF-EFI.7z) · [Guide](https://ocboot.com/dell-optiplex-9020sff-efi/) |
+- **Dell OptiPlex 3020** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3020-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-3020-efi/)
+- **Dell OptiPlex 3040** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3040-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-3040-efi/)
+- **Dell OptiPlex 3050** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3050-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-3050-efi/)
+- **Dell OptiPlex 3060** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3060-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-3060-efi/)
+- **Dell OptiPlex 3070** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3070-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-3070-efi/)
+- **Dell OptiPlex 3080** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3080-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-3080-efi/)
+- **Dell OptiPlex 3090** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-3090-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-3090-efi/)
+- **Dell OptiPlex 5040** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-5040-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-5040-efi/)
+- **Dell OptiPlex 5060** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-5060-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-5060-efi/)
+- **Dell OptiPlex 5070** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-5070-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-5070-efi/)
+- **Dell OptiPlex 7040** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7040-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-7040-efi/)
+- **Dell OptiPlex 7050** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7050-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-7050-efi/)
+- **Dell OptiPlex 7060** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7060-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-7060-efi/)
+- **Dell OptiPlex 7070 M SFF** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7070-M-SFF-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-7070-m-sff-efi/)
+- **Dell OptiPlex 7080** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7080-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-7080-efi/)
+- **Dell OptiPlex 7090** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-7090-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-7090-efi/)
+- **Dell OptiPlex 9010** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-9010-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-9010-efi/)
+- **Dell OptiPlex 9020** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-9020-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-9020-efi/)
+- **Dell OptiPlex 9020M** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-9020M-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-9020m-efi/)
+- **Dell OptiPlex 9020SFF** — [Download .7z](https://github.com/ocboot/Dell-OptiPlex-Hackintosh-EFI/releases/download/latest/Dell-OptiPlex-9020SFF-EFI.7z) · [ocboot.com](https://ocboot.com/dell-optiplex-9020sff-efi/)
 
 ## Quick Start
 
